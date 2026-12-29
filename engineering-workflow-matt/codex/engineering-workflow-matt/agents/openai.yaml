@@ -1,0 +1,6 @@
+interface:
+  display_name: "Matt 工程工作流"
+  short_description: "从需求盘问、规格确认到测试驱动开发、双维度评审和交付验收"
+  default_prompt: "使用 $engineering-workflow-matt 开始或恢复当前项目的工程工作流。"
+policy:
+  allow_implicit_invocation: false

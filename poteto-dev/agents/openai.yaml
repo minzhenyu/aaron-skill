@@ -1,0 +1,6 @@
+interface:
+  display_name: "土豆姐 · 完整开发流程"
+  short_description: "基于 pstack 的需求分析、实现、实测、审查与交付工作流"
+  default_prompt: "用 $poteto-dev 完成当前开发任务，按验收条件提供实测证据。"
+policy:
+  allow_implicit_invocation: false
